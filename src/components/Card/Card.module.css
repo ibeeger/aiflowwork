@@ -1,0 +1,44 @@
+.card {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.card:hover {
+  opacity: 0.85;
+}
+
+.card:active {
+  opacity: 0.7;
+}
+
+.col {
+  flex-direction: column;
+  width: 133px;
+}
+
+.flex {
+  flex-direction: row;
+  width: 121px;
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.label {
+  font-family: 'PingFang SC', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4em;
+  color: #000000;
+}
